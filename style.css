@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+header {
+  background-color: rgb(245, 249, 250);
+  height: 70px;
+  display: flex;
+
+  justify-content: space-around;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+header div {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  height: 100%;
+}
+#logo {
+  height: 50px;
+}
+#mode {
+  height: 30px;
+}
+#second {
+  display: flex;
+  align-items: center;
+  align-items: center;
+  height: 765px;
+  padding-left: 140px;
+}
+header section button {
+  height: 40px;
+  border: none;
+  width: 120px;
+  border-radius: 10px;
+  background-color: rgb(62, 127, 18);
+  color: white;
+  font-size: 15px;
+}
+#headphone {
+  height: 600px;
+}
+#inside {
+  display: flex;
+  align-items: center;
+}
+#product {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+#product h2 {
+  font-size: 60px;
+  font-weight: 300;
+}
+#product h1 {
+  font-size: 60px;
+  font-weight: 600;
+  color: rgb(93, 150, 199);
+}
+#product div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+#product p {
+  color: rgb(108, 108, 108);
+}
+#support {
+  height: 40px;
+  width: 200px;
+  border-radius: 10px;
+  border: 1.5px solid black;
+  background-color: rgb(238, 246, 253);
+}
+#second-back {
+  height: 820px;
+  background-image: url(/video.png);
+  background-size: cover;
+}
+#third {
+  height: 500px;
+}
+#third div {
+  display: flex;
+  justify-content: space-around;
+  padding-left: 40px;
+  padding-top: 100px;
+}
+#third div div {
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+  row-gap: 20px;
+  width: 320px;
+}
+#third div div img {
+  width: 60px;
+}
+#third div div h3 {
+  font-size: 25px;
+}
+#third div div:hover {
+  border: 2px solid black;
+
+  border-radius: 10px;
+}
+footer {
+  background-color: black;
+  color: white;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+footer div div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+footer div div h1 {
+  padding-bottom: 10px;
+}
